@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Auto Empire - Management</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link
+rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div>
+            <h2>Auto Empire</h2>
+            <p>Management Dashboard</p>
+        </div>
+
+        <i class="ri-car-fill"></i>
+
+    </header>
+
+
+    <!-- SEARCH -->
+
+    <div class="searchBox">
+
+        <i class="ri-search-line"></i>
+
+        <input
+            type="text"
+            id="dashboardSearch"
+            placeholder="Search">
+
+    </div>
+
+
+    <!-- TOTAL SECTION -->
+
+    <section class="totalSection">
+
+        <div class="totalCard">
+
+            <div class="totalIcon">
+                <i class="ri-car-line"></i>
+            </div>
+
+            <div>
+
+                <span>Total Cars</span>
+
+                <h1 id="totalCars">
+                    0
+                </h1>
+
+            </div>
+
+        </div>
+
+
+        <div class="totalCard">
+
+            <div class="totalIcon">
+                <i class="ri-checkbox-circle-line"></i>
+            </div>
+
+            <div>
+
+                <span>Available</span>
+
+                <h1 id="availableCars">
+                    0
+                </h1>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 1 -->
+
+    <h3 class="sectionTitle">
+        <i class="ri-car-fill"></i>
+        Car Management
+    </h3>
+
+    <div class="menuGrid">
+
+        <button
+            class="menuCard"
+            id="carManagementBtn">
+
+            <i class="ri-car-line"></i>
+
+            <span>
+                Cars
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="addCarBtn">
+
+            <i class="ri-add-circle-line"></i>
+
+            <span>
+                Add Car
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="lockedCarsBtn">
+
+            <i class="ri-lock-line"></i>
+
+            <span>
+                Locked Cars
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="bookingsBtn">
+
+            <i class="ri-calendar-check-line"></i>
+
+            <span>
+                Bookings
+            </span>
+
+        </button>
+
+    </div>
+
+
+    <!-- SECTION 2 -->
+
+    <h3 class="sectionTitle">
+        <i class="ri-bank-card-line"></i>
+        Payment Management
+    </h3>
+
+    <div class="menuGrid">
+
+        <button
+            class="menuCard"
+            id="paymentBtn">
+
+            <i class="ri-secure-payment-line"></i>
+
+            <span>
+                Payments
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="upiBtn">
+
+            <i class="ri-qr-code-line"></i>
+
+            <span>
+                UPI Settings
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="verifiedBtn">
+
+            <i class="ri-checkbox-circle-line"></i>
+
+            <span>
+                Verified
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="pendingBtn">
+
+            <i class="ri-time-line"></i>
+
+            <span>
+                Pending
+            </span>
+
+        </button>
+
+    </div>
+
+
+    <!-- SECTION 3 -->
+
+    <h3 class="sectionTitle">
+        <i class="ri-user-settings-line"></i>
+        Customer Management
+    </h3>
+
+    <div class="menuGrid">
+
+        <button
+            class="menuCard"
+            id="customersBtn">
+
+            <i class="ri-user-line"></i>
+
+            <span>
+                Customers
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="ticketsBtn">
+
+            <i class="ri-ticket-line"></i>
+
+            <span>
+                Tickets
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="requestsBtn">
+
+            <i class="ri-question-answer-line"></i>
+
+            <span>
+                Requests
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="notificationsBtn">
+
+            <i class="ri-notification-line"></i>
+
+            <span>
+                Notifications
+            </span>
+
+        </button>
+
+    </div>
+
+
+    <!-- SECTION 4 -->
+
+    <h3 class="sectionTitle">
+        <i class="ri-settings-3-line"></i>
+        Management
+    </h3>
+
+    <div class="menuGrid">
+
+        <button
+            class="menuCard"
+            id="reportsBtn">
+
+            <i class="ri-bar-chart-line"></i>
+
+            <span>
+                Reports
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="settingsBtn">
+
+            <i class="ri-settings-3-line"></i>
+
+            <span>
+                Settings
+            </span>
+
+        </button>
+
+
+        <button
+            class="menuCard"
+            id="refreshBtn">
+
+            <i class="ri-refresh-line"></i>
+
+            <span>
+                Refresh
+            </span>
+
+        </button>
+
+    </div>
+
+
+</div>
+
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>

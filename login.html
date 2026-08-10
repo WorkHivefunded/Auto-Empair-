@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Auto Empire - Employee Login</title>
+
+    <link
+        rel="stylesheet"
+        href="login.css"
+    >
+
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <section class="login-box">
+
+            <!-- LOGO -->
+
+            <div class="logo-box">
+                AE
+            </div>
+
+
+            <!-- BRAND -->
+
+            <span class="brand-name">
+                AUTO EMPIRE
+            </span>
+
+
+            <h1>
+                Employee Login
+            </h1>
+
+            <p class="subtitle">
+                Sign in to access your dashboard
+            </p>
+
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm">
+
+
+                <!-- EMPLOYEE ID -->
+
+                <label for="employeeId">
+                    EMPLOYEE ID
+                </label>
+
+                <input
+                    type="text"
+                    id="employeeId"
+                    placeholder="Enter Employee ID"
+                    autocomplete="username"
+                    required
+                >
+
+
+                <!-- PASSWORD -->
+
+                <label for="password">
+                    PASSWORD
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter Password"
+                    autocomplete="current-password"
+                    required
+                >
+
+
+                <!-- MESSAGE -->
+
+                <div
+                    id="loginMessage"
+                    class="login-message"
+                ></div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    id="loginButton"
+                >
+                    LOGIN
+                </button>
+
+            </form>
+
+
+            <p class="login-footer">
+                Auto Empire Employee Portal
+            </p>
+
+        </section>
+
+    </main>
+
+
+  <script
+    type="module"
+    src="login.js"
+></script>
+
+</body>
+
+</html>

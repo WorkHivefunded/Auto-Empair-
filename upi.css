@@ -1,0 +1,115 @@
+/* ===========================
+   AUTO EMPIRE UPI SETTINGS
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+background:#0F172A;
+color:#fff;
+
+}
+
+.container{
+
+max-width:500px;
+margin:auto;
+padding:20px;
+min-height:100vh;
+
+}
+
+.header{
+
+text-align:center;
+margin-bottom:25px;
+
+}
+
+.header h2{
+
+color:#FBBF24;
+font-size:30px;
+margin-bottom:5px;
+
+}
+
+.header p{
+
+color:#CBD5E1;
+
+}
+
+.card{
+
+background:#1E293B;
+padding:20px;
+border-radius:16px;
+
+}
+
+.card label{
+
+display:block;
+margin:15px 0 8px;
+font-weight:bold;
+color:#FBBF24;
+
+}
+
+.card input{
+
+width:100%;
+height:50px;
+border:none;
+outline:none;
+border-radius:10px;
+padding:0 15px;
+background:#0F172A;
+color:#fff;
+font-size:15px;
+
+}
+
+#savePayment{
+
+width:100%;
+height:50px;
+margin-top:25px;
+border:none;
+border-radius:10px;
+background:#FBBF24;
+color:#111827;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+
+}
+
+#savePayment:hover{
+
+opacity:.9;
+
+}
+
+@media(max-width:600px){
+
+.container{
+
+padding:15px;
+
+}
+
+.header h2{
+
+font-size:24px;
+
+}
+
+}

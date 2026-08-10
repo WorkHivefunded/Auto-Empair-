@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Auto Empire - Car Management</title>
+
+<link rel="stylesheet" href="car.css">
+
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<button id="backBtn">
+
+<i class="ri-arrow-left-line"></i>
+
+</button>
+
+<h2>Car Management</h2>
+
+<button id="refreshBtn">
+
+<i class="ri-refresh-line"></i>
+
+</button>
+
+</div>
+
+<div class="searchBox">
+
+<input
+type="text"
+id="searchCar"
+placeholder="Search Car Number">
+
+</div>
+
+<div class="topButtons">
+
+<button id="addCarBtn">
+
+<i class="ri-add-circle-fill"></i>
+
+<span>Add Car</span>
+
+</button>
+
+<button id="allCarsBtn">
+
+<i class="ri-car-fill"></i>
+
+<span>All Cars</span>
+
+</button>
+
+</div>
+
+<div id="addCarForm">
+
+<h3>Add New Car</h3>
+
+<input
+type="text"
+id="carNumber"
+placeholder="Car Number"
+required>
+
+<input
+type="text"
+id="carName"
+placeholder="Car Name"
+required>
+
+<input
+type="text"
+id="ownerName"
+placeholder="Owner Name"
+required>
+
+<input
+type="tel"
+id="ownerMobile"
+placeholder="10 Digit Mobile Number"
+maxlength="10"
+pattern="[6-9][0-9]{9}"
+inputmode="numeric"
+required>
+
+<input
+type="text"
+id="ownerLocation"
+placeholder="Owner Location"
+required>
+
+<input
+type="number"
+id="carPrice"
+placeholder="Car Price (₹)"
+required>
+
+<input
+type="number"
+id="bookingCharge"
+placeholder="Booking Amount (₹)"
+required>
+
+<select id="fuelType" required>
+
+<option value="">Select Fuel Type</option>
+<option value="Petrol">Petrol</option>
+<option value="Diesel">Diesel</option>
+<option value="CNG">CNG</option>
+<option value="Electric">Electric</option>
+<option value="Hybrid">Hybrid</option>
+
+</select>
+
+<input
+type="number"
+id="modelYear"
+placeholder="Model Year (Example: 2022)"
+min="1990"
+max="2035"
+required>
+
+<select id="carStatus">
+
+<option value="Available">Available</option>
+<option value="Booked">Booked</option>
+<option value="Sold">Sold</option>
+
+</select>
+
+<textarea
+id="carDescription"
+rows="4"
+placeholder="Car Description"></textarea>
+
+<button id="saveCar">
+Save Car
+</button>
+
+</div>
+
+<!-- ===========================
+     CAR LIST
+=========================== -->
+
+<div id="carList">
+
+<div class="emptyBox">
+
+<i class="ri-car-line"></i>
+
+<h2>No Cars Available</h2>
+
+<p>Add your first car to start.</p>
+
+</div>
+
+<!-- Car Card Example -->
+
+<div class="carCard" style="display:none;">
+
+<h3>Maruti Swift</h3>
+
+<p><b>Car No:</b> RJ14AB1234</p>
+
+<p><b>Owner:</b> Rahul Sharma</p>
+
+<p><b>Mobile:</b> 9876543210</p>
+
+<p><b>Location:</b> Jaipur</p>
+
+<p><b>Price:</b> ₹5,80,000</p>
+
+<p><b>Booking:</b> ₹21,000</p>
+
+<p><b>Fuel:</b> Petrol</p>
+
+<p><b>Year:</b> 2022</p>
+
+<p><b>Status:</b> Available</p>
+
+<p><b>Description:</b> Single Owner | Excellent Condition</p>
+
+<div class="carButtons">
+
+<button class="editBtn">
+Edit
+</button>
+
+<button class="deleteBtn">
+Delete
+</button>
+
+<button class="lockBtn">
+Lock
+</button>
+
+</div>
+
+</div>
+
+</div>
+<!-- Message Box -->
+
+<div id="messageBox"></div>
+
+</div>
+
+<!-- Firebase -->
+
+<script type="module" src="firebase.js"></script>
+
+<!-- Car JavaScript -->
+
+<script type="module" src="car.js"></script>
+
+</body>
+
+</html>

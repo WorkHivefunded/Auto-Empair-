@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Auto Empire - Booking Payment</title>
+
+<link rel="stylesheet" href="payment.css">
+
+<link
+href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="paymentPage">
+
+    <!-- HEADER -->
+
+    <header class="paymentHeader">
+
+        <div>
+            <h2>Auto Empire</h2>
+            <p>Secure Booking Payment</p>
+        </div>
+
+        <i class="ri-car-fill"></i>
+
+    </header>
+
+
+    <!-- CAR SEARCH -->
+
+    <div class="paymentCard">
+
+        <h3>
+            <i class="ri-search-line"></i>
+            Find Your Car
+        </h3>
+
+        <div class="carSearchBox">
+
+            <input
+                type="text"
+                id="carNumberInput"
+                placeholder="Enter Car Number">
+
+            <button id="findCar">
+                <i class="ri-search-line"></i>
+                Search
+            </button>
+
+        </div>
+
+        <div id="carMessage"></div>
+
+    </div>
+
+
+    <!-- CAR DETAILS -->
+
+    <div class="paymentCard">
+
+        <h3>
+            <i class="ri-car-line"></i>
+            Car Details
+        </h3>
+
+        <div class="detailRow">
+            <span>Car Name</span>
+            <b id="carName">-</b>
+        </div>
+
+        <div class="detailRow">
+            <span>Car Number</span>
+            <b id="carNumber">-</b>
+        </div>
+
+        <div class="detailRow">
+            <span>Booking Charges</span>
+            <b id="bookingAmount">₹0</b>
+        </div>
+
+    </div>
+
+
+    <!-- CUSTOMER DETAILS -->
+
+    <div class="paymentCard">
+
+        <h3>
+            <i class="ri-user-line"></i>
+            Customer Details
+        </h3>
+
+       <input
+    type="text"
+    id="customerName"
+    placeholder="Enter Name">
+        <input
+            type="tel"
+            id="customerMobile"
+            placeholder="Enter Mobile Number">
+
+    </div>
+
+
+    <!-- PAYMENT -->
+
+    <div class="paymentCard">
+
+        <h3>
+            <i class="ri-secure-payment-line"></i>
+            Make Payment
+        </h3>
+
+        <div class="upiBox">
+
+            <p>Pay To UPI ID</p>
+
+            <strong id="upiId">
+                Loading...
+            </strong>
+
+        </div>
+
+        <div class="amountBox">
+
+            <span>Payable Booking Amount</span>
+
+            <strong id="payableAmount">
+                ₹0
+            </strong>
+
+        </div>
+
+
+        <!-- PAY NOW -->
+
+        <button id="payNow">
+
+            <i class="ri-wallet-3-fill"></i>
+
+            Pay Now
+
+        </button>
+
+
+        <div id="payMessage"></div>
+
+
+<div id="upiApps" class="upiApps">
+
+    <p class="upiTitle">
+        Choose Payment App
+    </p>
+
+    <button type="button" id="phonePeBtn" class="upiAppBtn">
+        <span>📱</span>
+        PhonePe
+    </button>
+
+    <button type="button" id="gpayBtn" class="upiAppBtn">
+        <span>💳</span>
+        Google Pay
+    </button>
+
+    <button type="button" id="paytmBtn" class="upiAppBtn">
+        <span>💰</span>
+        Paytm
+    </button>
+
+</div>
+
+
+
+        <!-- PAYMENT DETAILS -->
+
+        <div id="paymentDetails" style="display:none;">
+
+            <div class="paidNotice">
+
+                <i class="ri-checkbox-circle-fill"></i>
+
+                <span>
+                    After completing payment, enter your UTR
+                    and upload the payment screenshot.
+                </span>
+
+            </div>
+
+
+            <select id="paymentMethod">
+
+                <option value="">
+                    Select Payment Method
+                </option>
+
+                <option value="UPI">
+                    UPI
+                </option>
+
+                <option value="Google Pay">
+                    Google Pay
+                </option>
+
+                <option value="PhonePe">
+                    PhonePe
+                </option>
+
+                <option value="Paytm">
+                    Paytm
+                </option>
+
+            </select>
+
+
+            <input
+                type="text"
+                id="transactionId"
+                placeholder="Enter UTR / Transaction ID">
+
+
+            <label class="uploadLabel">
+                Payment Screenshot
+            </label>
+
+            <input
+                type="file"
+                id="paymentScreenshot"
+                accept="image/*">
+
+
+            <button id="submitPayment">
+
+                <i class="ri-send-plane-fill"></i>
+
+                Submit For Verification
+
+            </button>
+
+        </div>
+
+        <div id="paymentMessage"></div>
+
+    </div>
+
+
+    <!-- PAYMENT STATUS -->
+
+    <div class="paymentCard">
+
+        <h3>
+            <i class="ri-information-line"></i>
+            Payment Status
+        </h3>
+
+        <div class="statusBox">
+
+            <span>Status</span>
+
+            <strong id="paymentStatus">
+                Not Submitted
+            </strong>
+
+        </div>
+
+        <div class="detailRow">
+
+            <span>UTR / Transaction ID</span>
+
+            <b id="statusTransaction">
+                -
+            </b>
+
+        </div>
+
+        <div class="detailRow">
+
+            <span>Verification</span>
+
+            <b id="verificationTime">
+                -
+            </b>
+
+        </div>
+
+    </div>
+
+
+    <!-- SUPPORT TICKET -->
+
+    <div class="paymentCard">
+
+        <h3>
+            <i class="ri-ticket-2-line"></i>
+            Customer Support
+        </h3>
+
+        <p class="ticketInfo">
+
+            Payment ya booking se related koi problem hai?
+            Support ticket submit karein.
+
+        </p>
+
+        <textarea
+            id="ticketMessage"
+            placeholder="Apni problem yahan likhein..."></textarea>
+
+        <button id="createTicket">
+
+            <i class="ri-send-plane-fill"></i>
+
+            Submit Ticket
+
+        </button>
+
+        <div id="ticketMessageBox"></div>
+
+    </div>
+
+
+    <!-- MY TICKET -->
+
+    <div class="paymentCard">
+
+        <h3>
+            <i class="ri-customer-service-2-line"></i>
+            My Ticket
+        </h3>
+
+        <div class="ticketStatus">
+
+            <span>Ticket Status</span>
+
+            <strong id="ticketStatus">
+                No Ticket
+            </strong>
+
+        </div>
+
+        <p id="adminReply">
+            No response yet.
+        </p>
+
+    </div>
+
+
+</div>
+
+
+<script type="module" src="payment.js"></script>
+
+</body>
+
+</html>

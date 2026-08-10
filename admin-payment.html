@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Auto Empire - Payment Verification</title>
+
+<link rel="stylesheet" href="admin-payment.css">
+
+<link
+href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="adminPaymentPage">
+
+    <header class="adminPaymentHeader">
+
+        <div>
+            <h2>Payment Verification</h2>
+            <p>Auto Empire Management</p>
+        </div>
+
+        <i class="ri-secure-payment-fill"></i>
+
+    </header>
+
+
+    <!-- SEARCH -->
+
+    <div class="searchBox">
+
+        <i class="ri-search-line"></i>
+
+        <input
+            type="text"
+            id="paymentSearch"
+            placeholder="Search Car Number / UTR / Customer">
+
+    </div>
+
+
+    <!-- PAYMENT LIST -->
+
+    <div id="paymentList">
+
+        <div class="emptyPayment">
+
+            <i class="ri-loader-4-line"></i>
+
+            <p>Loading payments...</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script type="module" src="admin-payment.js"></script>
+
+</body>
+
+</html>

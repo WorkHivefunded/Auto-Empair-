@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UPI Settings</title>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+
+    <style>
+
+        *{
+            box-sizing:border-box;
+            margin:0;
+            padding:0;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:#f5f6f8;
+            color:#111827;
+        }
+
+        .page{
+            max-width:500px;
+            margin:auto;
+            padding:18px;
+        }
+
+        .header{
+            background:#fff;
+            padding:18px;
+            border-radius:15px;
+            border:1px solid #e5e7eb;
+            margin-bottom:15px;
+        }
+
+        .header h2{
+            font-size:21px;
+        }
+
+        .header p{
+            color:#6b7280;
+            font-size:13px;
+            margin-top:5px;
+        }
+
+        .card{
+            background:#fff;
+            padding:18px;
+            border-radius:15px;
+            border:1px solid #e5e7eb;
+        }
+
+        label{
+            display:block;
+            font-size:13px;
+            font-weight:600;
+            margin-bottom:7px;
+        }
+
+        input{
+            width:100%;
+            padding:13px;
+            border:1px solid #d1d5db;
+            border-radius:10px;
+            outline:none;
+            font-size:14px;
+        }
+
+        button{
+            width:100%;
+            margin-top:14px;
+            padding:13px;
+            border:0;
+            border-radius:10px;
+            background:#b8860b;
+            color:#fff;
+            font-size:15px;
+            font-weight:600;
+            cursor:pointer;
+        }
+
+        #message{
+            margin-top:12px;
+            text-align:center;
+            font-size:13px;
+        }
+
+        .current{
+            margin-top:20px;
+            padding:13px;
+            background:#f9fafb;
+            border-radius:10px;
+        }
+
+        .current p{
+            font-size:12px;
+            color:#6b7280;
+        }
+
+        .current strong{
+            display:block;
+            margin-top:5px;
+            word-break:break-all;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="header">
+        <h2>UPI Settings</h2>
+        <p>Manage customer payment UPI ID</p>
+    </div>
+
+    <div class="card">
+
+        <label>UPI ID</label>
+
+        <input
+            type="text"
+            id="upiInput"
+            placeholder="example@upi"
+            autocomplete="off">
+
+        <button id="saveUPI">
+            Save UPI ID
+        </button>
+
+        <div id="message"></div>
+
+        <div class="current">
+
+            <p>Current UPI ID</p>
+
+            <strong id="currentUPI">
+                Loading...
+            </strong>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script type="module" src="upi.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,384 @@
+/* ==========================
+   AUTO EMPIRE PAYMENT
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f6f8;
+    color:#1f2937;
+}
+
+.paymentPage{
+    width:100%;
+    max-width:650px;
+    margin:auto;
+    padding:15px;
+}
+
+/* HEADER */
+
+.paymentHeader{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px;
+    margin-bottom:15px;
+    background:#ffffff;
+    border-radius:14px;
+    border:1px solid #e5e7eb;
+}
+
+.paymentHeader h2{
+    font-size:24px;
+    color:#111827;
+}
+
+.paymentHeader p{
+    margin-top:4px;
+    font-size:13px;
+    color:#6b7280;
+}
+
+.paymentHeader > i{
+    font-size:30px;
+    color:#d4a017;
+}
+
+/* CARD */
+
+.paymentCard{
+    background:#ffffff;
+    padding:18px;
+    margin-bottom:15px;
+    border-radius:14px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 3px 12px rgba(0,0,0,0.04);
+}
+
+.paymentCard h3{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:16px;
+    font-size:17px;
+    color:#111827;
+}
+
+.paymentCard h3 i{
+    color:#d4a017;
+    font-size:20px;
+}
+
+/* DETAILS */
+
+.detailRow{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    padding:11px 0;
+    border-bottom:1px solid #f0f0f0;
+}
+
+.detailRow:last-child{
+    border-bottom:none;
+}
+
+.detailRow span{
+    color:#6b7280;
+    font-size:13px;
+}
+
+.detailRow b{
+    color:#111827;
+    font-size:13px;
+    text-align:right;
+}
+
+/* INPUTS */
+
+.paymentCard input,
+.paymentCard select,
+.paymentCard textarea{
+    width:100%;
+    border:1px solid #d1d5db;
+    outline:none;
+    border-radius:9px;
+    padding:13px;
+    margin-bottom:12px;
+    background:#fff;
+    color:#111827;
+    font-size:14px;
+}
+
+.paymentCard textarea{
+    height:100px;
+    resize:none;
+}
+
+.paymentCard input:focus,
+.paymentCard select:focus,
+.paymentCard textarea:focus{
+    border-color:#d4a017;
+}
+
+/* UPI */
+
+.upiBox{
+    background:#faf7ed;
+    border:1px dashed #d4a017;
+    border-radius:10px;
+    padding:14px;
+    margin-bottom:12px;
+}
+
+.upiBox p{
+    font-size:12px;
+    color:#6b7280;
+    margin-bottom:5px;
+}
+
+.upiBox strong{
+    font-size:16px;
+    color:#111827;
+    word-break:break-all;
+}
+
+/* BUTTON */
+
+#submitPayment,
+#createTicket{
+    width:100%;
+    border:none;
+    border-radius:9px;
+    padding:14px;
+    background:#d4a017;
+    color:#fff;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#submitPayment i,
+#createTicket i{
+    margin-right:5px;
+}
+
+/* STATUS */
+
+.statusBox,
+.ticketStatus{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:13px;
+    border-radius:9px;
+    background:#f8fafc;
+    margin-bottom:12px;
+}
+
+.statusBox span,
+.ticketStatus span{
+    font-size:13px;
+    color:#6b7280;
+}
+
+#paymentStatus,
+#ticketStatus{
+    padding:5px 10px;
+    border-radius:20px;
+    background:#f59e0b;
+    color:#fff;
+    font-size:12px;
+}
+
+/* TICKET */
+
+.ticketInfo{
+    font-size:13px;
+    line-height:1.5;
+    color:#6b7280;
+    margin-bottom:12px;
+}
+
+#adminReply{
+    padding:12px;
+    background:#f8fafc;
+    border-radius:9px;
+    font-size:13px;
+    color:#6b7280;
+}
+
+/* MESSAGE */
+
+#paymentMessage,
+#ticketMessageBox{
+    margin-top:10px;
+    font-size:13px;
+    text-align:center;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    .paymentPage{
+        padding:10px;
+    }
+
+    .paymentHeader{
+        padding:15px;
+    }
+
+    .paymentHeader h2{
+        font-size:21px;
+    }
+
+    .paymentCard{
+        padding:15px;
+    }
+
+    .detailRow{
+        padding:9px 0;
+    }
+
+}
+.carSearchBox{
+    display:flex;
+    gap:8px;
+    margin-bottom:15px;
+}
+
+.carSearchBox input{
+    margin-bottom:0 !important;
+    flex:1;
+}
+
+.carSearchBox button{
+    border:0;
+    border-radius:9px;
+    padding:0 16px;
+    background:#d4a017;
+    color:#fff;
+    font-weight:bold;
+}
+
+.carSearchBox button i{
+    margin-right:4px;
+}
+/* ==========================
+   PAYMENT FLOW
+========================== */
+
+.amountBox{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px;
+    margin-bottom:12px;
+    background:#faf7ed;
+    border:1px solid #ead18a;
+    border-radius:10px;
+}
+
+.amountBox span{
+    font-size:13px;
+    color:#6b7280;
+}
+
+.amountBox strong{
+    font-size:20px;
+    color:#b8860b;
+}
+
+#payNow{
+    width:100%;
+    border:0;
+    border-radius:9px;
+    padding:14px;
+    background:#16a34a;
+    color:#fff;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#payNow i{
+    margin-right:5px;
+}
+
+#payMessage{
+    margin-top:10px;
+    text-align:center;
+    font-size:13px;
+}
+
+.paidNotice{
+    display:flex;
+    align-items:flex-start;
+    gap:9px;
+    padding:12px;
+    margin:14px 0;
+    border-radius:9px;
+    background:#eff6ff;
+    color:#1e40af;
+    font-size:12px;
+    line-height:1.5;
+}
+
+.paidNotice i{
+    font-size:19px;
+    flex-shrink:0;
+}
+
+.uploadLabel{
+    display:block;
+    margin:3px 0 7px;
+    font-size:13px;
+    font-weight:600;
+    color:#374151;
+}
+
+#paymentScreenshot{
+    padding:10px;
+}
+
+#submitPayment:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+}
+.upiApps{
+    display:none;
+    margin-top:15px;
+    padding:15px;
+    background:#fff;
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+}
+
+.upiTitle{
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.upiAppBtn{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border:1px solid #ddd;
+    border-radius:9px;
+    background:#fff;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.upiAppBtn span{
+    margin-right:7px;
+}

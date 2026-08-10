@@ -1,0 +1,228 @@
+/* ===========================
+   AUTO EMPIRE - CAR PAGE
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0F172A;
+color:#fff;
+}
+
+.container{
+width:100%;
+max-width:500px;
+margin:auto;
+padding:15px;
+min-height:100vh;
+}
+
+/* Header */
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.header h2{
+font-size:22px;
+font-weight:bold;
+}
+
+.header button{
+width:42px;
+height:42px;
+border:none;
+border-radius:10px;
+background:#1E293B;
+color:#FBBF24;
+font-size:20px;
+cursor:pointer;
+}
+
+/* Search */
+
+.searchBox{
+margin-bottom:15px;
+}
+
+.searchBox input{
+width:100%;
+height:48px;
+border:none;
+outline:none;
+border-radius:12px;
+padding:0 15px;
+background:#1E293B;
+color:#fff;
+font-size:15px;
+}
+
+/* Top Buttons */
+
+.topButtons{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-bottom:20px;
+}
+
+.topButtons button{
+height:48px;
+border:none;
+border-radius:12px;
+background:#FBBF24;
+color:#111827;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+}
+/* ===========================
+   ADD CAR FORM
+=========================== */
+
+#addCarForm{
+display:none;
+flex-direction:column;
+gap:12px;
+background:#1E293B;
+padding:18px;
+border-radius:16px;
+margin-bottom:20px;
+}
+
+#addCarForm h3{
+text-align:center;
+color:#FBBF24;
+margin-bottom:8px;
+}
+
+#addCarForm input{
+height:46px;
+border:none;
+outline:none;
+border-radius:10px;
+padding:0 15px;
+background:#0F172A;
+color:#fff;
+font-size:14px;
+}
+
+#saveCar{
+height:48px;
+border:none;
+border-radius:10px;
+background:#FBBF24;
+color:#111827;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* ===========================
+   EMPTY BOX
+=========================== */
+
+.emptyBox{
+background:#1E293B;
+border-radius:16px;
+padding:40px 20px;
+text-align:center;
+margin-top:20px;
+}
+
+.emptyBox i{
+font-size:60px;
+color:#FBBF24;
+margin-bottom:15px;
+}
+
+.emptyBox h3{
+margin-bottom:10px;
+}
+
+.emptyBox p{
+font-size:14px;
+color:#B0B8C4;
+}
+
+/* ===========================
+   CAR CARD
+=========================== */
+
+.carCard{
+background:#1E293B;
+border-radius:16px;
+padding:16px;
+margin-bottom:15px;
+}
+
+.carCard h3{
+color:#FBBF24;
+margin-bottom:10px;
+}
+
+.carCard p{
+margin:5px 0;
+font-size:14px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.carButtons{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+margin-top:15px;
+}
+
+.editBtn,
+.deleteBtn,
+.lockBtn{
+height:42px;
+border:none;
+border-radius:10px;
+font-size:13px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.editBtn{
+background:#2563EB;
+color:#fff;
+}
+
+.deleteBtn{
+background:#DC2626;
+color:#fff;
+}
+
+.lockBtn{
+background:#16A34A;
+color:#fff;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:600px){
+
+.carButtons{
+grid-template-columns:1fr;
+}
+
+}
